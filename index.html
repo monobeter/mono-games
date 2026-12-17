@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="MONO 遊戲總站 — MONO AI 影像工作室的六款免費小遊戲匯集站：聖誕老公公、紅白機打磚塊、心動小鎮、SKYBREAK 裂空戰機、光翼守護者、雙風格塔羅。" />
+    <meta name="description" content="MONO 遊戲總站 — MONO AI 影像工作室的七款免費小遊戲匯集站：聖誕老公公、紅白機打磚塊、心動小鎮、SKYBREAK 裂空戰機、光翼守護者、雙風格塔羅、幸運大轉盤。" />
     <link rel="icon" href="data:," />
     <title>MONO 遊戲總站</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -198,6 +198,8 @@
       .play:hover { background: var(--gold); color: #fff8ea; }
       .play .arrow { font-size: 1.05em; }
       .card[hidden] { display: none; }
+      .cover.wheel { background: radial-gradient(circle at 50% 42%, #fff3d6 0%, #f6d98b 55%, #d9a84e 100%); display: grid; place-items: center; }
+      .cover.wheel svg { height: 92%; width: auto; max-width: 80%; filter: drop-shadow(0 10px 18px rgba(84,62,32,.35)); }
 
       /* ---------- Services ---------- */
       .svc-grid {
@@ -306,7 +308,7 @@
       <div class="wrap">
         <p class="brand">MONO AI 影像工作室</p>
         <h1>MONO <span class="gold">遊戲總站</span></h1>
-        <p class="lead">六款免費小遊戲，全部免下載、打開就能玩：懷舊街機、空戰彈幕、治癒小鎮，還有雙風格塔羅占卜。玩累了，順便看看我們能為你的店做的事。</p>
+        <p class="lead">七款免費小遊戲，全部免下載、打開就能玩：懷舊街機、空戰彈幕、治癒小鎮、雙風格塔羅占卜，還有商家幸運大轉盤。玩累了，順便看看我們能為你的店做的事。</p>
         <div class="hero-cta">
           <a class="btn btn-gold" href="#games">開始玩遊戲</a>
           <a class="btn btn-ghost" href="#services">看看我們的服務</a>
@@ -332,6 +334,7 @@
           <button type="button" class="chip" data-filter="action" aria-pressed="false">動作刺激</button>
           <button type="button" class="chip" data-filter="chill" aria-pressed="false">輕鬆治癒</button>
           <button type="button" class="chip" data-filter="fortune" aria-pressed="false">占卜</button>
+          <button type="button" class="chip" data-filter="shop" aria-pressed="false">商家引流</button>
         </div>
 
         <div class="grid" id="gameGrid">
@@ -392,6 +395,37 @@
               <h3>雙風格塔羅・78 張</h3>
               <p>穆夏燙金古典與霓虹賽博，兩種風格自由切換。完整 78 張牌，每日一牌、三牌陣、五牌陣，附正逆位牌義圖鑑。</p>
               <a class="play" href="https://monobeter.github.io/tarot-game/" target="_blank" rel="noopener">開始占卜 <span class="arrow">→</span></a>
+            </div>
+          </article>
+          <article class="card" data-cat="shop">
+            <div class="cover wheel" role="img" aria-label="幸運大轉盤示意圖：金色邊框的彩色抽獎轉盤">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="96" fill="#8a5a1e"/>
+                <circle cx="100" cy="100" r="90" fill="#f7e3ae"/>
+                <g>
+                  <path d="M100 100 L100 14 A86 86 0 0 1 160.8 39.2 Z" fill="#c0392b"/>
+                  <path d="M100 100 L160.8 39.2 A86 86 0 0 1 186 100 Z" fill="#e67e22"/>
+                  <path d="M100 100 L186 100 A86 86 0 0 1 160.8 160.8 Z" fill="#f1c40f"/>
+                  <path d="M100 100 L160.8 160.8 A86 86 0 0 1 100 186 Z" fill="#27ae60"/>
+                  <path d="M100 100 L100 186 A86 86 0 0 1 39.2 160.8 Z" fill="#16a085"/>
+                  <path d="M100 100 L39.2 160.8 A86 86 0 0 1 14 100 Z" fill="#2980b9"/>
+                  <path d="M100 100 L14 100 A86 86 0 0 1 39.2 39.2 Z" fill="#8e44ad"/>
+                  <path d="M100 100 L39.2 39.2 A86 86 0 0 1 100 14 Z" fill="#d6336c"/>
+                </g>
+                <g fill="#fff8ea">
+                  <circle cx="100" cy="10" r="4"/><circle cx="163.6" cy="36.4" r="4"/><circle cx="190" cy="100" r="4"/><circle cx="163.6" cy="163.6" r="4"/>
+                  <circle cx="100" cy="190" r="4"/><circle cx="36.4" cy="163.6" r="4"/><circle cx="10" cy="100" r="4"/><circle cx="36.4" cy="36.4" r="4"/>
+                </g>
+                <path d="M100 2 L112 22 L88 22 Z" fill="#8a5a1e"/>
+                <circle cx="100" cy="100" r="26" fill="#fff8ea" stroke="#8a5a1e" stroke-width="4"/>
+                <text x="100" y="109" text-anchor="middle" font-size="22" font-weight="900" fill="#8a5a1e" font-family="serif">福</text>
+              </svg>
+            </div>
+            <div class="body">
+              <span class="tag">商家引流示範</span>
+              <h3>幸運大轉盤</h3>
+              <p>商家引流示範遊戲：轉盤抽獎、中獎跳彩帶並給兌換碼，客人截圖到店使用，自然加 LINE、回店消費。獎項與中獎機會都能照店家活動客製。</p>
+              <a class="play" href="https://monobeter.github.io/lucky-wheel/" target="_blank" rel="noopener">開始轉 <span class="arrow">→</span></a>
             </div>
           </article>
         </div>
